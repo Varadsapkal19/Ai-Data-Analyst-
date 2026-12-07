@@ -1,0 +1,11 @@
+customer_id,customer_name,segment,country,signup_date
+CUST-001,Apex Global Corp,Enterprise,United States,2024-03-15
+CUST-002,Meridian Systems,Enterprise,United Kingdom,2024-05-22
+CUST-003,Vanguard Logistics,Mid-Market,Canada,2024-08-10
+CUST-004,Horizon Retail Group,Enterprise,Germany,2024-09-01
+CUST-005,Summit Partners,SMB,United States,2025-01-12
+CUST-006,Kestrel BioTech,Mid-Market,United Kingdom,2025-02-18
+CUST-007,BluePeak Supplies,SMB,Australia,2025-03-05
+CUST-008,Northstar Energy,Enterprise,Canada,2025-04-20
+CUST-009,Crestline Media,Mid-Market,United States,2025-05-14
+CUST-010,Oakridge Manufacturing,SMB,United Kingdom,2025-06-30
