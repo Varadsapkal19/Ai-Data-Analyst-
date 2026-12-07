@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: ai-data-analyst-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://ai-data-analyst-eta-three.vercel.app
+      - key: GEMINI_API_KEY
+        sync: false
