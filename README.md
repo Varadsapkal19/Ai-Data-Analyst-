@@ -94,15 +94,15 @@ flowchart LR
 
 ## 5. Project Screenshots
 
-### Overview Dashboard
-Live operational KPIs calculated from uploaded datasets, record counts, data quality scores, recent datasets, and recent SQL/AI analytical runs.
-
-![Overview Dashboard](screenshots/dashboard-overview.png)
-
 ### Split-Screen Authentication
 Clean editorial split-screen login interface with pre-filled demo credentials (`DigitalBackOffice@gmail.com`) and Argon2id + `HttpOnly` cookie session security.
 
 ![Authentication Login Screen](screenshots/login-page.png)
+
+### Overview Dashboard
+Live operational KPIs calculated from uploaded datasets, record counts, data quality scores, recent datasets, and recent SQL/AI analytical runs.
+
+![Overview Dashboard](screenshots/dashboard-overview.png)
 
 ---
 
@@ -170,6 +170,7 @@ docker compose up --build -d
 Included in [`data/samples/`](data/samples/):
 - [`sales_data.csv`](data/samples/sales_data.csv) — 31 orders across 4 regions and 6 months, including statistical spike and negative-value anomalies.
 - [`customers.csv`](data/samples/customers.csv) — 10 customer profiles joinable on `customer_id`.
+- [`Walmart_Sales.csv`](data/samples/Walmart_Sales.csv) — 6,435 weekly store sales records across 8 columns (`Store`, `Date`, `Weekly_Sales`, `Holiday_Flag`, `Temperature`, `Fuel_Price`, `CPI`, `Unemployment`).
 
 Try asking:
 1. *"Which region generated the highest revenue?"*
@@ -215,7 +216,7 @@ npm run build
 │   ├── types/             # TypeScript interfaces
 │   ├── next.config.ts     # Standalone build + Vercel /api/v1 proxy rewrite
 │   └── Dockerfile
-├── data/samples/          # Sample CSV datasets (sales_data.csv, customers.csv)
+├── data/samples/          # Sample CSV datasets (sales_data.csv, customers.csv, Walmart_Sales.csv)
 ├── docs/                  # Complete engineering documentation (9 specifications)
 ├── screenshots/           # Application screenshots used in README
 ├── docker-compose.yml     # Full-stack PostgreSQL + FastAPI + Next.js orchestration
